@@ -3,6 +3,7 @@ Författare och datum.
 
 Inledning
 Här beskriver du kortfattat arbetets syfte/mål, arbetssätt, genomförande.
+Syftet med mitt projekt var att koda ett clickerspel med funktioner som t.ex. en counter, klick-knapp, upgraderingar och en funktion som låter spelaren spara sina framsteg/poäng. Jag började med att fixa GUI, view och controller. Sedan implementerade jag spelets grundfunktioner som knappen som ger spelaren poäng, upgraderingar och poängräknare. 
 
 Bakgrund
 Redovisa arbetets olika delar. Så att läsaren förstår vad du gjort och hur.
